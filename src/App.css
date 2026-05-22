@@ -1,0 +1,4 @@
+/* App-level styles — intentionally minimal since components use inline styles */
+* {
+  box-sizing: border-box;
+}
